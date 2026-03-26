@@ -11,8 +11,8 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Environment variables (VERY important)
-/.env*
+# Environment variables 
+/.env
 !.env.example
 
 # Vercel
